@@ -1,6 +1,6 @@
 <div align="center">
 
-![banner](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Susheel%20Kumar%20Reddy&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Data%20Engineer%20%7C%20Applied%20AI%20%26%20ML&descSize=20&descAlignY=60)
+![banner](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Susheel%20Kumar%20Reddy&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Data%20Engineer%20%7C%20Applied%20AI%20and%20ML&descSize=20&descAlignY=60)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2C9CDB&center=true&vCenter=true&width=640&lines=Building+reliable+data+pipelines;Snowflake+%7C+Databricks+%7C+Power+BI;Turning+data+into+machine+learning+solutions;Open+to+great+data+%26+AI+conversations)](https://github.com/reddythip)
 
