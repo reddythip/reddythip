@@ -33,6 +33,7 @@ class Susheel:
 |---|---|---|
 | Checking if someone changed the database again | A watcher that spots schema changes live and tells me | [Schema Change Detection SaaS](https://github.com/reddythip/Schema-Change-Detection-SaaS) |
 | Remembering who is whose cousin | A family tree you can click through, one node at a time | [Rootwise](https://github.com/reddythip/Rootwise) |
+| Forgetting where a moment happened | Voice notes pinned to places, so the spot reminds me (built together with [Anirudh](https://github.com/Anirudhreddy7799)) | [echotrail](https://github.com/reddythip/echotrail) |
 | Reading every junk text | A small neural net that sorts spam at **98.0% accuracy** | [AI for Business Portfolio](https://github.com/reddythip/SusheelThipparthi_AI_For_Business_Portfolio) |
 | Waiting for motivation | 100 days of tiny Python reps, no motivation required | [bootcamp](https://github.com/reddythip/bootcamp) |
 
