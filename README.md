@@ -1,54 +1,53 @@
 <div align="center">
 
-![banner](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Susheel%20Kumar%20Reddy&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Data%20Engineer%20%7C%20Applied%20AI%20and%20ML&descSize=20&descAlignY=60)
+![banner](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Susheel%20Kumar%20Reddy&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Playing%20with%20data%2C%20models%20and%20ideas&descSize=20&descAlignY=60)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2C9CDB&center=true&vCenter=true&width=640&lines=Building+reliable+data+pipelines;Snowflake+%7C+Databricks+%7C+Power+BI;Turning+data+into+machine+learning+solutions;Open+to+great+data+%26+AI+conversations)](https://github.com/reddythip)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2C9CDB&center=true&vCenter=true&width=640&lines=Playing+with+data;Training+small+models+to+see+what+they+learn;Turning+ideas+into+working+things;Learning+in+public)](https://github.com/reddythip)
 
 ![Profile views](https://komarev.com/ghpvc/?username=reddythip&label=Profile%20views&color=2c5364&style=for-the-badge)
 
 </div>
 
-## 👋 About Me
+## 👋 Hey, I'm Susheel
 
-I'm a **Senior Data Engineer** who designs and ships data pipelines, cloud data platforms on **Snowflake** and **Databricks**, and **Power BI** reporting that business teams actually use. I'm now extending that foundation into **applied AI and machine learning**, from classical models to neural networks and NLP.
+I like poking at data, training small models to see what they learn, and turning ideas into things that actually run. This page is just my work: what I've built, what I'm curious about, and what I'm trying next.
 
-- 🔭 Building: schema-change detection for data pipelines and a family-tree platform
-- 🧠 Learning: applied AI, deep learning with Keras, and NLP
-- 🎓 M.S. in Computer Science, University of Central Missouri
-- 💬 Ask me about: data pipelines, lakehouse design, and getting started with ML
+## 💡 Ideas I keep coming back to
 
-## 🛠️ Tech Stack
+- 🔔 What if a pipeline could tell you the moment its data shape changes, before anything breaks?
+- 🌳 What if a family history was a living graph you could explore, not a flat list of names?
+- 📨 How does a model learn to tell spam from a normal text, using nothing but word counts?
+- 🔁 What happens when you write a little code every single day for 100 days?
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white) ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-
-## 🏅 Certifications
-
-![Databricks Certified Data Engineer Associate](https://img.shields.io/badge/Databricks-Certified%20Data%20Engineer%20Associate-FF3621?style=flat-square) ![AWS Certified Data Engineer Associate](https://img.shields.io/badge/AWS-Certified%20Data%20Engineer%20Associate-FF9900?style=flat-square) ![AWS Solutions Architect Associate](https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-FF9900?style=flat-square) ![CKA](https://img.shields.io/badge/CNCF-Certified%20Kubernetes%20Administrator-326CE5?style=flat-square)
-
-## 🚀 Featured Projects
-
-### 🏆 [AI for Business Portfolio](https://github.com/reddythip/SusheelThipparthi_AI_For_Business_Portfolio)
-Seven hands-on machine learning projects covering classification, SVMs, decision trees, PCA, neural networks and NLP. The capstone is an **SMS spam classifier** built with NLTK, Bag-of-Words and Keras that reaches **98.0% test accuracy** and **99.2% spam precision**.
+## 🧪 What I've built
 
 ### 🔔 [Schema Change Detection SaaS](https://github.com/reddythip/Schema-Change-Detection-SaaS)
-Detects schema changes in data pipelines in near real time, so downstream breakages are caught early. Built with **Python**.
+Watches a live SQLite database and flags schema changes in near real time. It has a Python backend, Alembic migrations, a web dashboard, and Docker and Kubernetes setup so it can run anywhere.
 
 ### 🌳 [Rootwise](https://github.com/reddythip/Rootwise)
-A family-tree application that links relatives as connected nodes, from grandchild back to grandfather. Built with **TypeScript**.
+An ancestry app where everyone is a node in a connected family tree, from the grandchild all the way back to the grandfather. Built with TypeScript.
 
-## 📈 Currently Focused On
+### 📨 [AI for Business Portfolio](https://github.com/reddythip/SusheelThipparthi_AI_For_Business_Portfolio)
+Seven machine learning notebooks covering classification, SVMs, decision trees, PCA, neural networks and NLP. The favorite one is an **SMS spam detector** that reaches **98.0% test accuracy** and **99.2% spam precision**.
+
+### 🔁 [bootcamp](https://github.com/reddythip/bootcamp)
+My daily Python practice, one day at a time, up to Day 100.
+
+## 🔬 How my spam detector thinks
 
 ```mermaid
 flowchart LR
-    A[Data pipelines] --> B[Lakehouse and warehouse]
-    B --> C[Reporting with Power BI]
-    B --> D[Machine learning models]
-    D --> E[Business decisions]
+    A[Raw SMS text] --> B[Clean and tokenize]
+    B --> C[Count words]
+    C --> D[Small neural network]
+    D --> E[Ham or spam]
 ```
+
+## 🧰 Tools I play with
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
 
 <div align="center">
 
